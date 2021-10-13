@@ -1,4 +1,4 @@
-FROM node:10.14.2-stretch
+FROM node:14-buster
 
 COPY .build /.build
 RUN /.build/build.sh
